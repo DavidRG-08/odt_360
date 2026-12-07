@@ -1,3 +1,9 @@
+# Archivos estáticos recopilados
+/staticfiles/
+
+# Logs
+error.log
+
 # Archivos que no se requieren
 usuarios.py
 /rh_app
